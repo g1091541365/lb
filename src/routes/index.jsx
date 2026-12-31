@@ -39,7 +39,7 @@ class Index extends React.Component {
 					className="lb-menu"
 					onClick={this.handleMenuItemChange}
 					selectedKeys={[selectedKey]}
-					// theme="dark"
+				// theme="dark"
 				>
 					{
 						MENU.map(each => (
@@ -49,7 +49,7 @@ class Index extends React.Component {
 						))
 					}
 				</Menu>
-				<div style={{ color: 'red' }}>紧急联系人:18201418656(赵鹏)，13051087731(高昊祯)</div>
+				<div style={{ color: 'red' }}>紧急联系人:182xxxxxxxx(赵鹏)，130xxxxxxxx(高昊祯)</div>
 			</>
 		);
 	}

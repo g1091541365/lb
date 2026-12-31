@@ -20,7 +20,7 @@ class Index extends React.Component {
 		return (
 			<div>
 				<Button onClick={() => this.props.history.goBack()} style={{ margin: 10 }} type="primary">
-					<Icon type="arrow-left"/>
+					<Icon type="arrow-left" />
 					<span>返回</span>
 				</Button>
 				<Collapse className="lb-collapse">
@@ -50,8 +50,8 @@ class Index extends React.Component {
 						<p>*根据个人需求准备创可贴、消炎药、晕车药等</p>
 					</Panel>
 					<Panel header="紧急联系人" key="contact">
-						<p>赵&nbsp;&nbsp;&nbsp;&nbsp;鹏：18201418656</p>
-						<p>高昊祯：13051087731</p>
+						<p>赵&nbsp;&nbsp;&nbsp;&nbsp;鹏：182xxxxxxxx</p>
+						<p>高昊祯：130xxxxxxxx</p>
 					</Panel>
 				</Collapse>
 			</div>
